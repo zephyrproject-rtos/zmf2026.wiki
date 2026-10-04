@@ -125,7 +125,7 @@ Some Background:
 
 ### D4: Test Suites in Tiers
 
-**Decision required:** Which Zephyr tests suites belong to which tier on a per PR basis? Which areas of the code base would benefit the most from Hardware in the Loop testing for CI?
+**Decision required:** Should Zephyr code changes automatically belong to a specific tier? Which areas of the code base would benefit the most from Hardware in the Loop testing for CI?
 
 | Top Level | Tier | Detailed List |
 | :-: | :-: | :-: |
