@@ -103,6 +103,7 @@ Some Background:
 
 - The Process Working Group began exploring a priority tiered hardware system in 2021 (<https://github.com/zephyrproject-rtos/zephyr/issues/38566>), with the goal of enabling Tier 1 boards as a hardware run requirement.
 - The Process Working Group concept was brought to a TSC vote in September of 2022 (<https://lists.zephyrproject.org/g/tsc/message/1464>) and passed on a vote. Unfortunately there appears to be limited further efforts.
+  - Last mention in Testing WG was 05/08/2025 for a "light Hardware-in-the-loop" testing, which does not include many details.
 
 **Possible outcomes:**
 
