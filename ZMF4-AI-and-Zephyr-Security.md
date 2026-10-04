@@ -7,8 +7,6 @@
 - David Brown, Linaro (Lead Organizer & Moderator)
 - Benjamin Cabé, Zephyr Project (Documentation, co-organizer)
 
-Each session has been allocated 2 free passes for critical attendees to make decisions. Please indicate "\*" for the individual to be sent a free pass to attend ZMF.
-
 ## Decision or Outcome Sought
 
 State in one or two sentences what the session should accomplish.
