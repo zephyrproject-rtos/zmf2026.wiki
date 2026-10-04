@@ -1,6 +1,6 @@
 # Zephyr Maintainer Forum Agenda
 
-| Time | Track 1 | Track 2 |
+| Time | Track 1 (South Hall 2 - A) | Track 2 (South Hall 2 - B) |
 | :-: | :-: | :-: |
 | 9:00 AM - 10:45 AM | [Quality & Safety: Error Checking & Coding Guidelines, Coding Scanning: Part I](ZMF5-Safety-and-Code-Quality)<br>Hosts: Tobias, Kate, Adolfo, Anas, Pieter | [AI (with security case studies)](ZMF4-AI-and-Zephyr-Security)<br>Hosts: Benjamin, David |
 | *15 Minute Break* | | |
