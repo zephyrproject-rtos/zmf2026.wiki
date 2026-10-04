@@ -8,5 +8,5 @@
 | *60 Minute Lunch* | | |
 | 1:45 PM - 3:30 PM | [Zephyr Profiles — Scaling from Tiny Devices to Rich Embedded Systems](ZMF7-Zephyr-Profiles)<br>Hosts: Anas, Fabio | [Hardware Testing](ZMF1-Hardware-Testing)<br>Hosts: Dan, Parthiban |
 | *15 Minute Break* | | |
-| 3:45 PM - 5:30 PM | [Scaling Zephyr (From Monorepo to Ecosystem: How Zephyr Scales to Thousands of Platforms)](ZMF6-Scaling-Zephyr)<br>Hosts: Anas, Johan | [Security, Regulatory and CRA](ZMF2-Security-Regulatory-and-CRA)<br>Hosts: Martin, Kate |
+| 3:45 PM - 5:30 PM | [Scaling Zephyr (From Monorepo to Ecosystem: How Zephyr Scales to Thousands of Platforms)](ZMF6-Scaling-Zephyr)<br>Hosts: Anas, Johann | [Security, Regulatory and CRA](ZMF2-Security-Regulatory-and-CRA)<br>Hosts: Martin, Kate |
 
