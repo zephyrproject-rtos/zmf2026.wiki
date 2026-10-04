@@ -16,7 +16,9 @@ State in one or two sentences what the session should accomplish.
 **By the end of this session, participants should have:**
 
 - Agreed on:
-  - [Decision or principle]
+  - Where should skills that developers in the project create reside.
+  - What level of review should skills have before they are published to the project level.
+  - What categories of skills should the project host (onboarding, security, etc.)
   - [Decision or principle]
 - Identified:
   - [Open issue requiring follow-up]
