@@ -16,14 +16,13 @@
 
 ## Decision or Outcome Sought
 
-Work towards
-
-State in one or two sentences what the session should accomplish.
+Work towards clarity on what our initial configurations will be for the safety scope.
+Understanding of the end-to-end analysis flow - clear understanding of what is in upstream, what will the safety artifacts consist of
 
 **By the end of this session, participants should have:**
 
 - Agreed on:
-  - [Decision or principle]
+  - Path to identify the initial build configuration for the initial 61508 assessment. 
   - [Decision or principle]
 - Identified:
   - [Open issue requiring follow-up]
