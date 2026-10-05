@@ -79,6 +79,7 @@ Is the `reqmgmt` repository a possible home for this? https://github.com/zephyrp
 ### Problem 3 - Long term product support in practice
 3.1 Many product makers need to continue fixing/supporting their SW over much longer than any release (LTS) lifecycle.
 With product lifetimes > 10-20 years, both backporting and jumping to a new release must be much simpler.
+
 3.2 Many product vendors also have a need to start developing on very new SoCs (so the HW is supported for long enough).
 (This new HW will/can not be supported in the previous LTS)
 => It must be easier for a vendor to start working from main/a non-LTS release and update Zephyr versions as they develop their product, and up to an LTS which properly supports that SoC.
