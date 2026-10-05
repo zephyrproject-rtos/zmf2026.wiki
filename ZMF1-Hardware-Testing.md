@@ -30,6 +30,9 @@ State in one or two sentences what the session should accomplish.
     - Board failures
     - Point of Contact
     - Priority of fixing on-site issues
+    - Telling infra failures apart from real test failures
+    - Keeping boards alive for an LTS lifetime
+    - Tool and probe firmware versions across labs
     - ???
   - What is the effort required to implement?
   - [Open issue requiring follow-up]
