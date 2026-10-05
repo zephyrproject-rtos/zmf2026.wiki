@@ -123,23 +123,112 @@ Some Background:
 | Tier 3 | | | X | |
 | Tier 4 | | | | X |
 
-### D4: Test Suites in Tiers
+### D4 Alternate: Identification of Tiers in Tree
 
-**Decision required:** Should Zephyr code changes automatically belong to a specific tier? Which areas of the code base would benefit the most from Hardware in the Loop testing for CI?
+**Decision Required:** How would board tier inclusion be shown in the code?
 
-| Top Level | Tier | Detailed List |
-| :-: | :-: | :-: |
-| **arch** | | |
-| **boards** | | |
-| **drivers** | | |
-| **dts** | | |
-| **kernel** | | |
-| **lib** | | |
-| **modules** | | |
-| **snippets** | | |
-| **soc** | | |
-| **subsys** | | |
-| **tests** | | |
+How do we define a discoverable means to which boards are available on a per
+tier basis?  Does this need to be something that is integratable with
+`twister`, or should board tier distinction live outside and feed into driving
+`twister`?
+
+By adding a new YAML file in tests?  For example `tests/tier_support.yaml`
+
+```yaml
+tier_board_support:
+  tier_0:
+    - native_sim
+    - native_sim/native/64
+  tier_1:
+    - arduino_uno_r4@minima/r7fa4m1ab3cfm
+  tier_2:
+    - arduino_uno_r4@wifi/r7fa4m1ab3cfm
+```
+
+By adding a new mapping to the boards/**/boards.yml?
+
+For example:
+```diff
+  name: rpi_pico2
+  full_name: Raspberry Pi Pico 2
+  vendor: raspberrypi
++  tier: 2
+  socs:
+    - name: rp2350a
+      variants:
+        - name: w
+          cpucluster: m33_0
+          variants:
+            - name: mcuboot
+              cpucluster: m33_0
+        - name: mcuboot
+          cpucluster: m33_0
+```
+
+Other options.. ?
+
+**Decision Required:** Do tests need to be associated to a tier? If yes, how?
+
+By adding a mapping to `tests/**/test.yml`?  For example:
+
+```diff
+common:
+  tags:
+    - filesystem
+    - littlefs
++    - tier_2
+  platform_allow:
+    - nrf52840dk/nrf52840
+    - native_sim
+    - native_sim/native/64
+    - mr_canhubk3
+```
+
+By adding a board mappings to `tests/**/test.yml`?  For example:
+
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+```diff
+common:
+  tags:
+    - filesystem
+    - littlefs
++  tier:
++    platform_allow_0:
++      - native_sim
++      - native_sim/native/64
++    platform_allow_1:
++      - nrf52840dk/nrf52840
++    platform_allow_2:
++      - mr_canhubk3
+```
+
+</td>
+<td width="50%" valign="top">
+
+```diff
+common:
+  tags:
+    - filesystem
+    - littlefs
++  platform_allow:
++    tier_0:
++      - native_sim
++      - native_sim/native/64
++    tier_1:
++      - nrf52840dk/nrf52840
++    tier_2:
++      - mr_canhubk3
+```
+
+</td>
+</tr>
+</table>
+
+Other methods?
 
 ### D5: Board Hosting
 
