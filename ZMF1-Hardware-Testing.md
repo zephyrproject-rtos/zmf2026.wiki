@@ -17,7 +17,7 @@ State in one or two sentences what the session should accomplish.
   - How tiered board support will be implemented
   - Where boards used for HIL will be housed
   - Where HIL tests will be utilized in the codebase
-  - If no, how does the Zephyr project leverage the information from hardware vendors already collected for making PR and release determinations?
+  - If D1 is No, how does the Zephyr project leverage the information from hardware vendors already collected for making PR and release determinations?
 - Identified:
   - How shall the project handle board failures that are not included in the HIL?
   - What additional features shall be investigated?
