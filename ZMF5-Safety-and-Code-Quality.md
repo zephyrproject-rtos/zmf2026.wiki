@@ -49,9 +49,14 @@ What is the right way to find, document and verify the Kconfig configuration sub
 Background: While Kconfig is one of the key strengths of Zephyr, it also spans a huge space of possible configurations that are impossible to verfiy one by one. The Kernel alone is configured by approximately 200 Symbols (CONFIG_USERSPACE, CONFIG_COOP_ENABLED, ...). 
 
 Q1: Are the current Kconfig default values the correct ones for safe use?
+
 Q2: What Kconfig symbols can be altered to remain in the safe configuration sub-space?
+
 Q3: What mechanism could be implemented to detect when a non-safe configuration is built?
+
 Q4: Do we have to add additional scenarios to the kernel tests to better sample the safe configuration space during verification?
+
+Q5: Can we build on top of the hardening yaml effort from https://github.com/zephyrproject-rtos/zephyr/pull/116673 (related to Q1/Q2)
 
 ### Problem 2 - Integration Assumptions (Assumptions of use)
 
