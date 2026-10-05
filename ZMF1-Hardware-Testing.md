@@ -9,7 +9,7 @@
 
 ## Decision or Outcome Sought
 
-State in one or two sentences what the session should accomplish.
+Decide whether Zephyr wants hardware in the loop testing in CI, and if yes, agree on board tiers, where boards are hosted and how results reach PRs.
 
 **By the end of this session, participants should have:**
 
