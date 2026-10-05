@@ -123,7 +123,7 @@ Some Background:
 | Tier 3 | | | X | |
 | Tier 4 | | | | X |
 
-### D4 Alternate: Identification of Tiers in Tree
+### D4: Identification of Tiers in Tree
 
 **Decision Required:** How would board tier inclusion be shown in the code?
 
