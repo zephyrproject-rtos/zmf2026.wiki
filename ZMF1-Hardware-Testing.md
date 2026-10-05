@@ -82,6 +82,8 @@ Current state, as far as I can tell:
 
 ## Questions Requiring Agreement
 
+Decisions likely needing TSC approval: D2 (revisits the 2022 TSC vote), D4 (tree and test.yml changes), D5 and D6 (project hosted infra).
+
 ### D1: Hardware Based Testing
 
 **Decision required:** Does the project still desire hardware in the loop testing in CI/CD?
