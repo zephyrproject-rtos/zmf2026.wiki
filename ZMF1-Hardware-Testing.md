@@ -5,7 +5,7 @@
 ## Key Speakers, Leads, and Required Attendees
 
 - Dan Kalowsky, Qualcomm (Lead Organizer & Moderator)
-- Parthiban, Luminiz (co-organizer)
+- Parthiban, Linumiz (co-organizer)
 
 ## Decision or Outcome Sought
 
