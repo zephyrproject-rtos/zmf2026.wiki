@@ -77,7 +77,14 @@ Q1: Where and how do we store Zephyr's assumptions of use?
 
 Is the `reqmgmt` repository a possible home for this? https://github.com/zephyrproject-rtos/reqmgmt
 
-### Problem 3 - Safety Analysis/Design for Safety 
+### Problem 3 - Long term product support in practice
+3.1 Many product makers need to continue fixing/supporting their SW over much longer than any release (LTS) lifecycle.
+With product lifetimes > 10-20 years, both backporting and jumping to a new release must be much simpler.
+3.2 Many product vendors also have a need to start developing on very new SoCs (so the HW is supported for long enough).
+(This new HW will/can not be supported in the previous LTS)
+=> It must be easier for a vendor to start working from main/a non-LTS release and update Zephyr versions as they develop their product, and up to an LTS which properly supports that SoC.
+
+### Problem 4 - Safety Analysis/Design for Safety 
 
 A safety analysis is a risk based approach to systematically identify and remedy safety risks associated with the usage of a SW or HW component. For this analysis typically safety engineers would need to work together with the subject matter experts (maintainers or code owners in our case). For instance freedom of interference is always one of the main topics to be considered.
 
@@ -86,7 +93,7 @@ Q1: How well can freedom of interference be realized in today's design - Isolati
 Q2: To what extent can https://github.com/zephyrproject-rtos/zephyr/pull/118015 help?
 Q3: How can/should maintainers be included in the safety analysis?
 
-### Problem 4 - How to extend the safety scope beyond its initial scope
+### Problem 5 - How to extend the safety scope beyond its initial scope
 
 Companies need to include more than (just) the kernel in their products.
 
