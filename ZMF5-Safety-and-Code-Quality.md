@@ -23,7 +23,9 @@ Understanding of the end-to-end analysis flow - clear understanding of what is i
 
 - Agreed on:
   - Path to identify the initial build configuration for the initial 61508 assessment. 
-  - [Decision or principle]
+  - Where in the project to store integration assumptions of use.
+  - How can/should maintainers be included in the safety analysis of their sub systems.
+  - Recommendation on how all the tools to be used in safety analysis can be qualified.
 - Identified:
   - [Open issue requiring follow-up]
 - Assigned:
@@ -140,7 +142,7 @@ Q2: What measures exist today to validate that our tools work as expected?
     - Specification of what the tool is supposed to do? Inputs and Outputs
     - Test suites
 
-Q2: Is our current description of the build process accurate? 
+Q3: Is our current description of the build process accurate? 
 
     - https://docs.zephyrproject.org/latest/build/index.html
 
