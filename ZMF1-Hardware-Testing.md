@@ -268,7 +268,7 @@ In broad strokes, the process for submitting to a HIL process will likely take o
 6. Test worker runs twister with the pre-built artifacts.
 7. The PR is gated until the HIL test is completed and results collected.
 
-Two options exist for following this pattern.
+Three options exist for following this pattern.
 
 **Option 1** - the Zephyr project decides upon a framework and hosts a scheduler that distributes jobs to worker clients connected to it. An alphabetical list of (currently known) possible frameworks:
 
@@ -310,6 +310,19 @@ Disadvantages:
 - Limited to no insight into infrastructure failures.
 - Will require coordination on GitHub access tokens to submit work.
 - Difficult to update workflows.
+
+**Option 3** - Hybrid. The Zephyr project defines a common result format and submission API, and provides a reference scheduler setup that labs may use or ignore.
+
+Advantages:
+
+- Existing HIL setups keep working, they only need to report in the common format.
+- New labs have a ready setup to start with.
+- Unifies the HIL reporting format already seen in PRs.
+
+Disadvantages:
+
+- Two paths to maintain, the reference setup and the API.
+- Still limited insight into infrastructure failures for labs not using the reference setup.
 
 ## Proposed Session Agenda
 
