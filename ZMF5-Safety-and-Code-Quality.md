@@ -1,5 +1,6 @@
 # Safety & Code Quality
 
+
 [← Agenda](Zephyr-Maintainers-Forum-2026) · ZMF#5 · 2026-10-06 · Part I: 9:00 AM - 10:45 AM · Part II: 11:00 AM - 12:45 PM
 
 ## Key Speakers, Leads, and Required Attendees
@@ -44,34 +45,76 @@ Include:
 
 **Problem statement:**
 
-Which standard configurations should we target? How document?
+In order to achieve safety certification the projects needs to demonstrate what's called systematic capability according to IEC 61508.
+In essence this means that the projects needs to show that required processes such as requirements capture, design verification or safety analysis are implemented and executed. To this end our Safety Chair Stephane Parenti (@parphane), Wind River has recently published 
+https://github.com/zephyrproject-rtos/zephyr/pull/120739 to outline the comprehensive set of required processes. 
 
-- Defaults need to be documented, and what retest if configuration changes.
-- Which can be changed and which can not be changed.
-- Symbols - changed to non compliant value. Leaving safety scope.
+As per the current project's work practices there are (unsurprisingly) a couple of open gaps and questions how we should implement these processes in the least friction-causing way.
 
-Integration Assumptions
+The open problems that we want to discuss in this session: 
 
-- What are basic assumptions of use?
-- Where do we store them (strictdoc, docs, ??)
+### Problem 1 - Configuration Management 
 
-How to extend to Network Stacks, USB, Missing Drivers, etc.
+What is the right way to find, document and verify the Kconfig configuration sub-space which is safe.
 
-- Getting contributions of analysis - back to extend our scope?
-- Maintainers sign off on requirements to be "follow our methodology" & tests contributed to prove it out.
-- Paying others to extend beyond and contribute to upstream?
+Background: While Kconfig is one of the key strengths of Zephyr, it also spans a huge space of possible configurations that are impossible to verfiy one by one. The Kernel alone is configured by approximately 200 Symbols (CONFIG_USERSPACE, CONFIG_COOP_ENABLED, ...). 
 
-Isolation of certain component?
+Q1: Are the current Kconfig default values the correct ones for safe use?
+Q2: What Kconfig symbols can be altered to remain in the safe configuration sub-space?
+Q3: What mechanism could be implemented to detect when a non-safe configuration is built?
+Q4: Do we have to add additional scenarios to the kernel tests to better sample the safe configuration space during verification?
 
-- time, memory, etc.
-- FFI
+### Problem 2 - Integration Assumptions (Assumptions of use)
 
-New contributions best practices
+In order to allow product-makers the correct integration of Zephyr into their safety-critical products, the project is required to document
+the assumptions that the Zephyr code expects from its runtime-environment.
 
-- Where capture use cases
-- Safety scope evolution
+Assumptions of use can be put into three categories:
 
-Tool qualification:
+1. What pre-requisites have to be met?
+2. How must Zephyr be configured itself for safe use (see problem 1)
+3. What must the user know to correctly make use of the Zephyr API
+
+This leads to the following question:
+
+Q1: Where and how do we store Zephyr's assumptions of use?
+
+### Problem 3 - Safety Analysis/Design for Safety 
+
+A safety analysis is a risk based approach to systematically identify and remedy safety risks associated with the usage of a SW or HW component. For this analysis typically safety engineers would need to work together with the subject matter experts (maintainers or code owners in our case). For instance freedom of interference is always one of the main topics to be considered.
+
+Q1: How well can freedom of interference be realized in today's design - Isolation (time, memory) of certain component (driver, subsystem, kernel)
+
+Q2: To what extent can https://github.com/zephyrproject-rtos/zephyr/pull/118015 help?
+Q3: How can/should maintainers be included in the safety analysis?
+
+### Problem 4 - How to extend the safety scope beyond its initial scope
+
+Companies need to include more than (just) the kernel in their products.
+
+Guidelines would help to explain how the safety process could/should be rolled out to other 
+areas of the Zephyr project:
+
+1. Kernel
+2. Drivers
+3. Network stacks
+4. Subsystems
+   - FS
+   - Settings
+5. Arch / Processor
+6. Libraries
+   1. Rust, etc.
+8. Compiler
+
+Q1: How to extend to Drivers, SoC Code, Network Stacks, USB etc.
+
+    - Getting contributions of analysis - back to extend our scope?
+    - Maintainers sign off on requirements to be "follow our methodology" & tests contributed to prove it out.
+    - Paying others to extend beyond and contribute to upstream?
+
+Q2: When companies are willing to perform such activities downstream, how could they upstream and what acceptance criterias have to be met?
+
+### Problem 5 -  Tool qualification:
 
 - What is our "[set of tools](https://docs.google.com/spreadsheets/d/109fU0XZ_yTD54x5dlS-ppZPpsGZodRbL00ZmqOoEalc/edit?usp=drive_link)" that we depend on.
 - Toolchains - GNU/LLVM/IAR
@@ -82,27 +125,7 @@ Tool qualification:
   - Artifacts for safety analysis that depend on it
   - Minimum: Name, Version, Vendor, etc (SBOM specific)
 
-Companies are looking for:
 
-Safety expansion and use
-
-1. Kernel
-2. Drivers
-3. Network stacks
-4. FS
-5. Arch / Processor
-6. Libraries
-   1. Rust, etc.
-7. Application
-8. Compiler
-
-Responsibility
-
-- Creation --
-- Maintainers -- signoff that it's
-- Coordination
-
-RASC - responsible/support/?
 
 ## Scope
 
