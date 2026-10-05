@@ -75,6 +75,8 @@ Q1: Where and how do we store Zephyr's assumptions of use?
 
     - One example, where things can go wrong today: Semaphores must not be initialized more than once.
 
+Is the `reqmgmt` repository a possible home for this? https://github.com/zephyrproject-rtos/reqmgmt
+
 ### Problem 3 - Safety Analysis/Design for Safety 
 
 A safety analysis is a risk based approach to systematically identify and remedy safety risks associated with the usage of a SW or HW component. For this analysis typically safety engineers would need to work together with the subject matter experts (maintainers or code owners in our case). For instance freedom of interference is always one of the main topics to be considered.
