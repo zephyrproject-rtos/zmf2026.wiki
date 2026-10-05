@@ -34,17 +34,6 @@ Avoid outcomes such as “discuss the issue” or “raise awareness.” Describ
 
 ## Problem Statement
 
-Describe the specific problem the session is intended to solve.
-#120739
-Include:
-
-- What is not working today?
-- Who is affected?
-- What are the consequences if it is not addressed?
-- Why does this require a cross-project discussion?
-
-**Problem statement:**
-
 In order to achieve safety certification the projects needs to demonstrate what's called systematic capability according to IEC 61508.
 In essence this means that the projects needs to show that required processes such as requirements capture, design verification or safety analysis are implemented and executed. To this end our Safety Chair Stephane Parenti (@parphane), Wind River has recently published 
 https://github.com/zephyrproject-rtos/zephyr/pull/120739 to outline the comprehensive set of required processes. 
@@ -78,6 +67,8 @@ Assumptions of use can be put into three categories:
 This leads to the following question:
 
 Q1: Where and how do we store Zephyr's assumptions of use?
+
+    - One example, where things can go wrong today: Semaphores must not be initialized more than once.
 
 ### Problem 3 - Safety Analysis/Design for Safety 
 
@@ -116,15 +107,28 @@ Q2: When companies are willing to perform such activities downstream, how could 
 
 ### Problem 5 -  Tool qualification:
 
-- What is our "[set of tools](https://docs.google.com/spreadsheets/d/109fU0XZ_yTD54x5dlS-ppZPpsGZodRbL00ZmqOoEalc/edit?usp=drive_link)" that we depend on.
-- Toolchains - GNU/LLVM/IAR
-- Scripts - west, twister, strictdoc,
-- Need to write down expectations from ISO 20262 - Name, Version, Vendor, Usage Manual, known bugs, (Normal SBOM + Requirements + Test SPec & Results)
-- need to be "evaluated"
-  - Level of dependency
-  - Artifacts for safety analysis that depend on it
-  - Minimum: Name, Version, Vendor, etc (SBOM specific)
+To demonstrate systematic capability we also have to qualify and validate the tools that a required to build Software based on Zephyr. As tools the following qualify
 
+- Compilers and Linkers
+- Scripts that generate code during build time (e.g. edt_lib.py)
+- Scripts that help create the build configuration of the Software (e.g. Kconfig)
+- Build system files (e.g. CMakeLists.txt)
+
+Check this link for the complete "[set of tools](https://docs.google.com/spreadsheets/d/109fU0XZ_yTD54x5dlS-ppZPpsGZodRbL00ZmqOoEalc/edit?usp=drive_link)" that we depend on.
+
+Q1: What measures exist today to uniquely identify the tools we are using?
+
+    - Name, Version, Vendor, Usage Manual, known bugs, (Normal SBOM + Requirements + Test SPec & Results) (cf. ISO 26262)
+    - Level of dependency
+
+Q2: What measures exist today to validate that our tools work as expected?
+    
+    - Specification of what the tool is supposed to do? Inputs and Outputs
+    - Test suites
+
+Q2: Is our current description of the build process accurate? 
+
+    - https://docs.zephyrproject.org/latest/build/index.html
 
 
 ## Scope
