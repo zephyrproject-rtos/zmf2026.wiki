@@ -126,6 +126,8 @@ Some Background:
 | Tier 3 | | | X | |
 | Tier 4 | | | | X |
 
+Note: the D4 examples use tier_0 for native_sim, which is not in this matrix. Do we need a Tier 0 for emulators/native_sim?
+
 ### D4: Identification of Tiers in Tree
 
 **Decision Required:** How would board tier inclusion be shown in the code?
