@@ -47,9 +47,54 @@ The open problems that we want to discuss in this session:
 
 ### Topic 1 - End to End Establish Traceability
 
-### Topic 2 - Gaps on Maintaining Traceability as code Evolves
+Anas to show current status
 
-## Phase 2 - Safety Manual
+### Topic 2 - Gaps on Maintaining Traceability Scope as code Evolves
+
+Detection 
+Bug Fixes
+
+### Topic 3 - How to extend the safety scope beyond its initial scope
+
+Companies need to include more than (just) the kernel in their products.
+
+Guidelines would help to explain how the safety process could/should be rolled out to other 
+areas of the Zephyr project:
+
+1. Kernel
+2. Drivers
+3. Network stacks
+4. Subsystems
+   - FS
+   - Settings
+5. Arch / Processor
+6. Libraries
+   1. Rust, etc.
+8. Compiler
+
+Q1: How to extend to Drivers, SoC Code, Network Stacks, USB etc.
+
+    - Getting contributions of analysis - back to extend our scope?
+    - Maintainers sign off on requirements to be "follow our methodology" & tests contributed to prove it out.
+    - Paying others to extend beyond and contribute to upstream?
+
+Q2: When companies are willing to perform such activities downstream, how could they upstream and what acceptance criterias have to be met?
+
+
+### Topic 3 Coding Guidelines
+
+Do we have what we need? 
+
+### Topic 4 - Long term product support in practice
+
+Many product makers need to continue fixing/supporting their SW over much longer than any release (LTS) lifecycle.
+With product lifetimes > 10-20 years, both backporting and jumping to a new release must be much simpler.
+
+Many product vendors also have a need to start developing on very new SoCs (so the HW is supported for long enough).
+(This new HW will/can not be supported in the previous LTS)
+=> It must be easier for a vendor to start working from main/a non-LTS release and update Zephyr versions as they develop their product, and up to an LTS which properly supports that SoC.
+
+## Phase 2 - Assessment Readiness
 
 ### Problem 1 - Configuration Management 
 
@@ -86,15 +131,7 @@ Q1: Where and how do we store Zephyr's assumptions of use?
 
 Is the `reqmgmt` repository a possible home for this? https://github.com/zephyrproject-rtos/reqmgmt
 
-### Problem 3 - Long term product support in practice
-3.1 Many product makers need to continue fixing/supporting their SW over much longer than any release (LTS) lifecycle.
-With product lifetimes > 10-20 years, both backporting and jumping to a new release must be much simpler.
-
-3.2 Many product vendors also have a need to start developing on very new SoCs (so the HW is supported for long enough).
-(This new HW will/can not be supported in the previous LTS)
-=> It must be easier for a vendor to start working from main/a non-LTS release and update Zephyr versions as they develop their product, and up to an LTS which properly supports that SoC.
-
-### Problem 4 - Safety Analysis/Design for Safety 
+### Topic - Safety Analysis/Design for Safety 
 
 A safety analysis is a risk based approach to systematically identify and remedy safety risks associated with the usage of a SW or HW component. For this analysis typically safety engineers would need to work together with the subject matter experts (maintainers or code owners in our case). For instance freedom of interference is always one of the main topics to be considered.
 
@@ -103,31 +140,6 @@ Q1: How well can freedom of interference be realized in today's design - Isolati
 Q2: To what extent can https://github.com/zephyrproject-rtos/zephyr/pull/118015 help?
 Q3: How can/should maintainers be included in the safety analysis?
 
-### Problem 5 - How to extend the safety scope beyond its initial scope
-
-Companies need to include more than (just) the kernel in their products.
-
-Guidelines would help to explain how the safety process could/should be rolled out to other 
-areas of the Zephyr project:
-
-1. Kernel
-2. Drivers
-3. Network stacks
-4. Subsystems
-   - FS
-   - Settings
-5. Arch / Processor
-6. Libraries
-   1. Rust, etc.
-8. Compiler
-
-Q1: How to extend to Drivers, SoC Code, Network Stacks, USB etc.
-
-    - Getting contributions of analysis - back to extend our scope?
-    - Maintainers sign off on requirements to be "follow our methodology" & tests contributed to prove it out.
-    - Paying others to extend beyond and contribute to upstream?
-
-Q2: When companies are willing to perform such activities downstream, how could they upstream and what acceptance criterias have to be met?
 
 ### Problem 5 -  Tool qualification:
 
