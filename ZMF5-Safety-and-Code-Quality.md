@@ -169,19 +169,24 @@ Q3: Is our current description of the build process accurate?
     - https://docs.zephyrproject.org/latest/build/index.html
 
 
-## Scope
+## Safety Scope for first assessment
 
 ### In scope
 
-- [Area to be addressed]
-- [Area to be addressed]
-- [Area to be addressed]
+- Uniprocessors
+- Supervisor Mode
+- Simple Scheduling
+- User Space API
 
 ### Out of scope
 
-- [Related topic that will not be resolved in this session]
-- [Implementation details to be handled later]
-- [Topics requiring a separate session]
+- Drivers
+- Subsystems
+- HW Architecture / SoC 
+- Compilesrs
+- Libraries
+- Logging
+
 
 Clearly defining what is out of scope prevents the discussion from becoming too broad.
 
