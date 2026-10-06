@@ -33,7 +33,6 @@ Understanding of the end-to-end analysis flow - clear understanding of what is i
 
 - Questions to answer
   - Where in the project to store integration assumptions of use.
-  - How can/should maintainers be included in the safety analysis of their sub systems.
   - Recommendation on how all the tools to be used in safety analysis can be qualified.
   
 - Identified:
