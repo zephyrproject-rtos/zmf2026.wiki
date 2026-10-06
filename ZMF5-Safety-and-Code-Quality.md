@@ -133,7 +133,7 @@ Q1: Where and how do we store Zephyr's assumptions of use?
 
 Is the `reqmgmt` repository a possible home for this? https://github.com/zephyrproject-rtos/reqmgmt
 
-### Topic - Safety Analysis/Design for Safety 
+### Topic 3 - Safety Analysis/Design for Safety 
 
 A safety analysis is a risk based approach to systematically identify and remedy safety risks associated with the usage of a SW or HW component. For this analysis typically safety engineers would need to work together with the subject matter experts (maintainers or code owners in our case). For instance freedom of interference is always one of the main topics to be considered.
 
@@ -143,7 +143,7 @@ Q2: To what extent can https://github.com/zephyrproject-rtos/zephyr/pull/118015 
 Q3: How can/should maintainers be included in the safety analysis?
 
 
-### Topic -  Tool qualification:
+### Topic 4 -  Tool qualification:
 
 To demonstrate systematic capability we also have to qualify and validate the tools that a required to build Software based on Zephyr. As tools the following qualify
 
