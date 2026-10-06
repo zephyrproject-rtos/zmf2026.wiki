@@ -14,27 +14,25 @@
 **By the end of this session, participants should have:**
 
 - Agreed on:
-  - Process how vulnerabilities can be automatically matched with an application based on Zephyr
+  - Process how vulnerabilities can be automatically matched with a specific Zephyr application
   - To what extent the project shall support product developers with necessary steps for certification
+  - How the Zephyr Project itself can fulfill the reporting obligations for CRA
 - Identified:
-  - Gaps in documentation
-  - Helpful/necessary additional tooling (e.g. as part of west)
+  - Gaps in documentation for CRA process
+  - Gaps in tooling / infrastructure for the Zephyr Project itself
+  - Possible areas for improvement in subsystems to provide technical foundation for secure devices
 - Assigned:
   - [Owner and next action]
 
 ## Problem Statement
 
-The EU Cyber Resilience Act imposes obligations on manufacturers placing connected products with digital elements on the EU market, with vulnerability-reporting obligations applying from September 2026 and the main essential requirements from December 2027.
+The EU Cyber Resilience Act imposes obligations on open source projects and manufacturers of products with digital elements for the EU, with vulnerability-reporting obligations applying from September 2026 and the main essential requirements from December 2027.
 
 Zephyr already has tools e.g. for SBOM generation in place. However, becoming (and staying) CRA compliant requires much more:
 
 - Risk Assessment considering possible threats and attack vectors of a particular product
 - Continuous monitoring of published vulnerabilities and matching with used software components (based on the SBOM)
 - Reporting, fixing of vulnerabilities and deploying the fixes to devices in the field
-
-Within this workshop, we would like to discuss security and regulatory best practices (with special focus on CRA) with the Zephyr community.
-
-Many parts of the overall compliance process are out of scope of the Zephyr project itself. However, it could still be helpful to give pointers, discuss existing and potential new helpful tools that integrate well with Zephyr projects, and guide Zephyr users where possible.
 
 Relevant issues and PRs:
 
@@ -56,48 +54,57 @@ Relevant issues and PRs:
 
 ### In scope
 
-- Security and regulatory best practices for Zephyr-based products (incl. vulnerability monitoring)
+- Regulatory frameworks (RED and CRA) and their requirements
+- Defining guidance / best practices for vulnerability monitoring
 - Available and necessary tools specifically for the Zephyr ecosystem
-- Identifying gaps in documentation and tooling
+- Gaps in documentation, tooling and subsystems
 
 ### Out of scope
 
-- Generic risk assessment tools
-- Any product-specific processes and tools
-
-Clearly defining what is out of scope prevents the discussion from becoming too broad.
+- The inbound side of vulnerability reporting (see ZMF#4)
+- Risk assessment and any product-specific processes and tools
 
 ## Questions Requiring Agreement
 
-Frame the session around a limited number of explicit questions.
-
-### Decision 1: [Question]
+### Decision 1: Mapping between Regulatory Requirements and Zephyr Features
 
 **Decision required:**
-[Specific question participants must answer]
+
+Do we want to provide explicit guidance for Zephyr users with pointers to subsystems that help them fulfilling specific requieremenst?
+
+If yes, we need to keep this up to date and somehow state which feature is supported on which hardware (if possible at all). 
 
 **Possible outcomes:**
 
-- [Option]
-- [Option]
-- [Option]
-
-### Decision 2: [Question]
-
-**Decision required:**
-[Specific question]
-
-**Possible outcomes:**
-
-- [Option]
-- [Option]
-- [Option]
+- Yes and the open PRs can be used for further discussion (in the PR).
+- No, leave this to product developers.
 
 Repeat for no more than five or six primary decisions.
 
-## Proposed Session Agenda
+### Decision 2: Vulnerability Exploitability eXchange (VEX)
 
-Not too strict agenda, but we need to manage the discussion and time box it, i.e. for a 2 hour session
+**Decision required:**
+
+Do we want/need to create VEX for every reported vulnerability?
+
+**Possible outcomes:**
+
+- Yes.
+- No, [state reason here]
+
+### Decision 3: CRA Reporting Obligations
+
+**Decision required:**
+
+With the huge incoming numbers of bug reports and CVEs, which process do we want to establish for automated reporting to the CSIRT and ENISA?
+
+**Possible outcomes:**
+
+- [Option]
+- [Option]
+- [Option]
+
+## Proposed Session Agenda
 
 - Regulatory Frameworks (15 min)
 - Processes and Tooling (15 min)
