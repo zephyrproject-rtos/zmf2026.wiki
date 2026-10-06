@@ -28,12 +28,14 @@ Understanding of the end-to-end analysis flow - clear understanding of what is i
   - [Tobias] Document Assumptions of Use associated with scope defined
   - [Safety WG] Work with maintainers of code in enabled scope to sign off on functional requirements explicitly
   - [TBD] reassess Kernel - Architecture APIs with goal of minimize surface to simplify certification and architecture specific code. 
-  =
+  - [Safety WG to drive, but include call for participation from others] Pragmatically audit current set of coding guidelines and determine set we'll work with; then enable CI to add in these rules, and then increase over time. 
+
 
 - Questions to answer
   - Where in the project to store integration assumptions of use.
   - How can/should maintainers be included in the safety analysis of their sub systems.
   - Recommendation on how all the tools to be used in safety analysis can be qualified.
+  
 - Identified:
   - [Open issue requiring follow-up]
 - Assigned:
