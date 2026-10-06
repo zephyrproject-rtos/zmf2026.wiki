@@ -79,8 +79,6 @@ If yes, we need to keep this up to date and somehow state which feature is suppo
 - Yes and the open PRs can be used for further discussion (in the PR).
 - No, leave this to product developers.
 
-Repeat for no more than five or six primary decisions.
-
 ### Decision 2: Vulnerability Exploitability eXchange (VEX)
 
 **Decision required:**
