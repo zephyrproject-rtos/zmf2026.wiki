@@ -34,6 +34,7 @@ Decide whether Zephyr wants hardware in the loop testing in CI, and if yes, agre
     - Telling infra failures apart from real test failures
     - Keeping boards alive for an LTS lifetime
     - Tool and probe firmware versions across labs
+    - Long term uptime testing (Is device alive after 90 days of uptime? Still functioning?)
     - ???
   - What is the effort required to implement?
   - [Open issue requiring follow-up]
