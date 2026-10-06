@@ -47,14 +47,14 @@ The open problems that we want to discuss in this session:
 
 ### Topic 1 - End to End Establish Traceability
 
-Anas to show current status.
-Mechanisms being used
-Translation to SPDX use with build SBOMs.
+- Anas to show current status.
+- Mechanisms being used
+- Translation to SPDX use with build SBOMs.
 
 ### Topic 2 - Gaps on Maintaining Traceability Scope as code Evolves
 
-Detection 
-Bug Fixes
+- Detection 
+- Bug Fixes
 
 ### Topic 3 - How to extend the safety scope beyond its initial scope
 
