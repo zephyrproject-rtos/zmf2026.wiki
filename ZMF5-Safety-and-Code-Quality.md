@@ -83,11 +83,11 @@ Q1: How to extend to Drivers, SoC Code, Network Stacks, USB etc.
 Q2: When companies are willing to perform such activities downstream, how could they upstream and what acceptance criterias have to be met?
 
 
-### Topic 3 Coding Guidelines
+### Topic 4 Coding Guidelines
 
 Do we have what we need? 
 
-### Topic 4 - Long term product support in practice
+### Topic 5 - Long term product support in practice
 
 Many product makers need to continue fixing/supporting their SW over much longer than any release (LTS) lifecycle.
 With product lifetimes > 10-20 years, both backporting and jumping to a new release must be much simpler.
@@ -98,7 +98,7 @@ Many product vendors also have a need to start developing on very new SoCs (so t
 
 ## Phase 2 - Assessment Readiness
 
-### Problem 1 - Configuration Management 
+### Topic 1 - Configuration Management 
 
 What is the right way to find, document and verify the Kconfig configuration sub-space which is safe.
 
@@ -114,7 +114,7 @@ Q4: Do we have to add additional scenarios to the kernel tests to better sample 
 
 Q5: Can we build on top of the hardening yaml effort from https://github.com/zephyrproject-rtos/zephyr/pull/116673 (related to Q1/Q2)
 
-### Problem 2 - Integration Assumptions (Assumptions of use)
+### Topic 2 - Integration Assumptions (Assumptions of use)
 
 In order to allow product-makers the correct integration of Zephyr into their safety-critical products, the project is required to document
 the assumptions that the Zephyr code expects from its runtime-environment.
