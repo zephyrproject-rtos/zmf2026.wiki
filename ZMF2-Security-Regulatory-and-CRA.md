@@ -90,6 +90,8 @@ If yes, we need to keep this up to date and somehow state which feature is suppo
 
 Do we want/need to create VEX for every reported vulnerability?
 
+Related: https://github.com/kartben/zephyr/pull/541
+
 **Possible outcomes:**
 
 - Yes.
