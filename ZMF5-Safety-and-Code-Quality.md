@@ -43,6 +43,14 @@ As per the current project's work practices there are (unsurprisingly) a couple 
 
 The open problems that we want to discuss in this session: 
 
+## Phase 1 - Establish Baseline
+
+### Topic 1 - End to End Establish Traceability
+
+### Topic 2 - Gaps on Maintaining Traceability as code Evolves
+
+## Phase 2 - Safety Manual
+
 ### Problem 1 - Configuration Management 
 
 What is the right way to find, document and verify the Kconfig configuration sub-space which is safe.
