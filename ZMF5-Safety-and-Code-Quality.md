@@ -21,8 +21,16 @@ Understanding of the end-to-end analysis flow - clear understanding of what is i
 
 **By the end of this session, participants should have:**
 
-- Agreed on:
-  - Path to identify the initial build configuration for the initial 61508 assessment. 
+- Next Steps with Assignee
+  - [TBD] Enable Clang23 in CI in addition to gcc to take advantage of build checking emerging
+  - [TBD] Clang 19 --> Clang 23 port
+  - [Tobias] Submit RFC based on scope defined to enable/disable features possible in Zephyr
+  - [Tobias] Document Assumptions of Use associated with scope defined
+  - [Safety WG] Work with maintainers of code in enabled scope to sign off on functional requirements explicitly
+  - [TBD] reassess Kernel - Architecture APIs with goal of minimize surface to simplify certification and architecture specific code. 
+  =
+
+- Questions to answer
   - Where in the project to store integration assumptions of use.
   - How can/should maintainers be included in the safety analysis of their sub systems.
   - Recommendation on how all the tools to be used in safety analysis can be qualified.
@@ -186,9 +194,6 @@ Q3: Is our current description of the build process accurate?
 - Compilesrs
 - Libraries
 - Logging
-
-
-Clearly defining what is out of scope prevents the discussion from becoming too broad.
 
 ## Questions Requiring Agreement
 
