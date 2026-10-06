@@ -265,8 +265,8 @@ Usage in various scenarios also introduces engagement requirements. For example,
 In broad strokes, the process for submitting to a HIL process will likely take on the form of:
 
 1. PR submission
-2. Zephyr CI checks what tests and if any boards are needed for the PR through `scripts/ci/test_plan_v2.py`.
-3. Twister builds the test artifacts for each board.
+2. Zephyr CI generates a test plan for the PR and platform through `scripts/ci/test_plan_v2.py`.
+3. Twister builds the test artifacts for the board.
 4. The twister built artifacts are submitted for testing to a test scheduler.
 5. Test Scheduler distributes the job to a worker with the correct devices attached to it.
 6. Test worker runs twister with the pre-built artifacts.
