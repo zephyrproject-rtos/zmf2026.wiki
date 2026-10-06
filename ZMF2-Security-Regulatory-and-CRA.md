@@ -34,7 +34,7 @@ Zephyr already has tools e.g. for SBOM generation in place. However, becoming (a
 - Continuous monitoring of published vulnerabilities and matching with used software components (based on the SBOM)
 - Reporting, fixing of vulnerabilities and deploying the fixes to devices in the field
 
-Relevant issues and PRs:
+### Relevant issues and PRs:
 
 - **Documentation**
   - RED Cybersecurity Requirements (EN 18031-x)
@@ -48,7 +48,12 @@ Relevant issues and PRs:
 - **Automated Vulnerability Tracking**
   - Yocto project cve-check equivalent for vulnerability check at build time
     <https://github.com/zephyrproject-rtos/zephyr/issues/85570>
-- … ?
+
+### Tools:
+
+- Benjamin's SBOM visualizer: [kartben.github.io/spdx3_viz/](https://kartben.github.io/spdx3_viz/)
+- Dependency Track [dependencytrack.org](https://dependencytrack.org/)
+- VulnScout [vulnscout.io](https://vulnscout.io/)
 
 ## Scope
 
