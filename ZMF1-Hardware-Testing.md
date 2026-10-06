@@ -28,6 +28,7 @@ Decide whether Zephyr wants hardware in the loop testing in CI, and if yes, agre
     - LLM support
   - What challenges exist around long term usage/running?
     - Board failures
+      - Flash wear
     - Point of Contact
     - Priority of fixing on-site issues
     - Telling infra failures apart from real test failures
