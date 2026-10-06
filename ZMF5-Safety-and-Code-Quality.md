@@ -47,7 +47,9 @@ The open problems that we want to discuss in this session:
 
 ### Topic 1 - End to End Establish Traceability
 
-Anas to show current status
+Anas to show current status.
+Mechanisms being used
+Translation to SPDX use with build SBOMs.
 
 ### Topic 2 - Gaps on Maintaining Traceability Scope as code Evolves
 
@@ -141,7 +143,7 @@ Q2: To what extent can https://github.com/zephyrproject-rtos/zephyr/pull/118015 
 Q3: How can/should maintainers be included in the safety analysis?
 
 
-### Problem 5 -  Tool qualification:
+### Topic -  Tool qualification:
 
 To demonstrate systematic capability we also have to qualify and validate the tools that a required to build Software based on Zephyr. As tools the following qualify
 
