@@ -19,6 +19,9 @@
 Work towards clarity on what our initial configurations will be for the safety scope.
 Understanding of the end-to-end analysis flow - clear understanding of what is in upstream, what will the safety artifacts consist of
 
+**Materials shown during the session**
+[Anas' slides](https://docs.google.com/presentation/d/1pXE8lDWySXw3wOdBCuh1oMRo_LZ4vNII/edit?slide=id.p1#slide=id.p1)
+
 **By the end of this session, participants should have:**
 
 - Next Steps with Assignee
