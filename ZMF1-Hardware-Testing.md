@@ -357,3 +357,105 @@ Participants should:
 - Comment on the proposed scope.
 - Identify constraints that may have been overlooked.
 - Indicate strong objections before the session where possible.
+
+
+### NOTES after ZMF
+# ZMF#1 Hardware Testing - Session Summary
+
+- Event: Zephyr Maintainers Forum 2026, ZMF#1
+- Date: 2026-10-06, 1:45 PM - 3:30 PM
+- Organizers: Dan Kalowsky (Qualcomm, lead organizer and moderator), Parthiban (Linumiz, co-organizer)
+- Proposal: https://github.com/zephyrproject-rtos/zmf2026/wiki/ZMF1-Hardware-Testing
+
+## Topic
+
+Hardware in the loop (HIL) testing in Zephyr CI, on real hardware, at PR level, release candidate level, or whichever makes sense for the project.
+
+## Outcome on D1 (Do we want HIL testing in CI/CD?)
+
+- Majority: **Yes**
+- One attendee: **No**, for the following reasons:
+  - Dependency on infrastructure that does not exist yet
+  - No big picture yet of the infrastructure and how the project would proceed
+  - No guarantee that a reported result was really run and verified on the hardware
+
+## Discussion Points
+
+### 1. Label based CI trigger
+
+- HIL CI runs are triggered by a dedicated hardware testing label.
+- The label can be applied at PR, release candidate or release level.
+- When applied, the CI infrastructure builds, flashes and tests on real hardware.
+- This is one additional label on top of the labels Zephyr already uses.
+
+### 2. Merge queue based trigger
+
+- Alternative to the label based trigger.
+- PRs approved by assignees and maintainers land in a merge queue, and HIL testing is triggered from the merge queue.
+- Open: TBC whether this means the GitHub native merge queue or a separate project/repository tracking approved PRs.
+
+### 3. Board farm and ownership
+
+- Whether to have a board farm: not settled, both yes and no were raised.
+- Key concern is ownership: who handles hardware failures, hardware connections, and ongoing upkeep.
+
+### 4. Tiers and grouped testing
+
+- Tier 0: QEMU / emulator based testing, already in Zephyr CI, continues as is.
+- Tier 1: grouped set of hardware, for example Nordic nRF52840, ST boards, Infineon boards. A HIL failure on any Tier 1 board is a blocker and the PR cannot be merged.
+- Tier 2: another grouped set of hardware.
+- Testable hardware in the tiers must pass for tagged PRs and release candidates.
+- Open: TBC whether a Tier 2 failure blocks PR merge or only RC/release.
+- Open: TBC on the note "Tier 1 -> LTS -> Block PRs".
+
+### 5. ICs which are not MCUs
+
+- Peripheral ICs such as Wi-Fi chipsets over SPI or I2C cannot run standalone and need a host MCU or host machine.
+- Open question: how to test these in HIL.
+- Some attendees offered to provide their Wi-Fi chipsets for testing over SPI.
+
+### 6. Standard format definition and upload
+
+- Most attendees leaned towards **Option 3 (Hybrid)** from the proposal.
+- Build/compilation happens in Zephyr CI.
+- Labs and individuals run tests on their own local or distributed benches with their own scripts.
+- Results are uploaded in a standard format defined by the project, as proof that the test passed on that hardware.
+- This lets anyone with hardware contribute results.
+
+### 7. MCU + IP matrix
+
+- Instead of testing every MCU with all peripherals and all samples/tests, tag a subset of IPs (for example UART, I2C, SPI, possibly excluding USB).
+- Build an MCU specific IP matrix to scope what is tested together.
+- Status: idea raised, not agreed.
+
+### 8. Docs boards page - CI/CD verified marker
+
+- The Zephyr docs boards page (filterable by architecture and vendor) shows a verified tick for boards that have real HIL results.
+- Gives public visibility of which hardware has actually been tested.
+
+### 9. Workflow cadence
+
+- Options discussed: weekly, regression runs (for core changes such as kernel or architecture), daily.
+- To be planned based on what makes sense for the project. Not decided.
+
+### 10. Polling vs notification
+
+- Some contributors prefer polling for work over receiving GitHub notifications/push per PR.
+- Community suggestion: a simple script that takes a PR number, fetches the changes, builds, flashes and tests on local hardware, instead of a generalized framework.
+- Results then reported via the standard format (point 6).
+
+### 11. Test coverage matrix
+
+- Publicly visible matrix showing which IPs and tests are covered on which hardware.
+- Pairs with the MCU + IP matrix (point 7).
+
+## Open Items
+
+- Merge queue: native GitHub merge queue or separate tracking project/repo.
+- Tier 2 blocking semantics (PR vs RC/release).
+- Tier 1 and LTS relationship ("Tier 1 -> LTS -> Block PRs").
+- How to test non-MCU peripheral ICs.
+- Board farm ownership model.
+- Standard result format definition and upload mechanism.
+- Workflow cadence.
+- Owners and next actions: not assigned in these notes.
