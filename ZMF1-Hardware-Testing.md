@@ -358,9 +358,7 @@ Participants should:
 - Identify constraints that may have been overlooked.
 - Indicate strong objections before the session where possible.
 
-
-### NOTES after ZMF
-# ZMF#1 Hardware Testing - Session Summary
+# ZMF#1 Hardware Testing - Session Summary (Updated: 10.10.2026)
 
 - Event: Zephyr Maintainers Forum 2026, ZMF#1
 - Date: 2026-10-06, 1:45 PM - 3:30 PM
