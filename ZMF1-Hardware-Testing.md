@@ -456,4 +456,5 @@ Hardware in the loop (HIL) testing in Zephyr CI, on real hardware, at PR level, 
 - Board farm ownership model.
 - Standard result format definition and upload mechanism.
 - Workflow cadence.
-- Owners and next actions: not assigned in these notes.
+- Owners and next actions:
+  - dkalowsk to submit RFC for proposed changes
