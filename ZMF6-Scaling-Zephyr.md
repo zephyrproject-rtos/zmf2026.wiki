@@ -3,8 +3,7 @@
 [← Agenda](Zephyr-Maintainers-Forum-2026) · ZMF#6 · 2026-10-06 · 3:45 PM - 5:30 PM
 
 
-Meeting notes and summary: https://github.com/zephyrproject-rtos/zmf2026/wiki/Meeting-Summary:-Scaling-Zephyr-%E2%80%94-From-Monorepo-to-Ecosystem
-
+[[Meeting notes and Summary: Scaling Zephyr]]
 
 ## Key Speakers, Leads, and Required Attendees
 
