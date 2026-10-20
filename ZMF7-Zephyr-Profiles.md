@@ -2,6 +2,9 @@
 
 [← Agenda](Zephyr-Maintainers-Forum-2026) · ZMF#7 · 2026-10-06 · 1:45 PM - 3:30 PM
 
+
+[[Session Summary and Notes - Zephyr Profiles]] - Based on transcript of recording of the session.
+
 ## Key Speakers, Leads, and Required Attendees
 
 - Anas Nashif, TSC Chair (Lead Organizer & Moderator)
