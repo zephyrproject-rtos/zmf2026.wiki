@@ -3,6 +3,9 @@
 
 [← Agenda](Zephyr-Maintainers-Forum-2026) · ZMF#5 · 2026-10-06 · Part I: 9:00 AM - 10:45 AM · Part II: 11:00 AM - 12:45 PM
 
+
+[[Session notes and summary - Safety and Code Quality]] - Based on session transcript
+
 ## Key Speakers, Leads, and Required Attendees
 
 - Tobias K, Inovex (Zephyr Safety Architect, lead host)
