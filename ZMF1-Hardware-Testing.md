@@ -458,3 +458,5 @@ Hardware in the loop (HIL) testing in Zephyr CI, on real hardware, at PR level, 
 - Workflow cadence.
 - Owners and next actions:
   - dkalowsk to submit RFC for proposed changes
+
+Proposal is submitted: https://github.com/zephyrproject-rtos/zephyr/pull/126319
